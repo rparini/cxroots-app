@@ -4,7 +4,7 @@
   "homepage": "https://rparini.github.io/cxroots-app",
   "private": true,
   "engines": {
-    "node": "26.14.0",
+    "node": "26.15.0",
     "yarn": "4.19.0"
   },
   "packageManager": "yarn@4.19.0",
@@ -24,7 +24,7 @@
   },
   "devDependencies": {
     "@types/node": "26.6.12",
-    "@types/plotly.js": "3.0.15",
+    "@types/plotly.js": "3.0.16",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "@types/react-plotly.js": "2.6.4",
@@ -37,7 +37,7 @@
     "playwright": "1.65.2",
     "prettier": "3.10.2",
     "typescript": "7.0.2",
-    "vite": "8.4.2",
+    "vite": "8.4.4",
     "vite-tsconfig-paths": "6.1.1",
     "vitest": "5.1.2",
     "vitest-browser-react": "2.3.0"
