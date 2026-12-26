@@ -413,9 +413,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@maplibre/maplibre-gl-style-spec@npm:^26.11.0":
-  version: 26.11.0
-  resolution: "@maplibre/maplibre-gl-style-spec@npm:26.11.0"
+"@maplibre/maplibre-gl-style-spec@npm:^27.6.0":
+  version: 27.7.0
+  resolution: "@maplibre/maplibre-gl-style-spec@npm:27.7.0"
   dependencies:
     "@mapbox/jsonlint-lines-primitives": "npm:^2.0.3"
     "@mapbox/unitbezier": "npm:^1.0.0"
@@ -427,11 +427,11 @@ __metadata:
     gl-style-format: dist/gl-style-format.mjs
     gl-style-migrate: dist/gl-style-migrate.mjs
     gl-style-validate: dist/gl-style-validate.mjs
-  checksum: 10c0/65d806531b2990f6825f740c67b06c9960bfd3c69dca6cefe52804a166c0072daf7e9fde6c773af626da2d51827cb143fae7facc104ab695b53aa39edbd0023d
+  checksum: 10c0/68d89bb76e8d038181de6fab37ce80b0111d82d04e3997adf9e724fd267aeb96bb19370ee828f5fcc0ba85671da0597f308571b42ba93a89dd435f9698803b6c
   languageName: node
   linkType: hard
 
-"@maplibre/mlt@npm:^1.3.0":
+"@maplibre/mlt@npm:^1.6.0":
   version: 1.6.1
   resolution: "@maplibre/mlt@npm:1.6.1"
   dependencies:
@@ -440,7 +440,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@maplibre/vt-pbf@npm:^4.3.3":
+"@maplibre/vt-pbf@npm:^4.3.5":
   version: 4.3.5
   resolution: "@maplibre/vt-pbf@npm:4.3.5"
   dependencies:
@@ -802,13 +802,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@plotly/d3-sankey@npm:0.12.3":
-  version: 0.12.3
-  resolution: "@plotly/d3-sankey@npm:0.12.3"
+"@plotly/d3-sankey@npm:0.12.4":
+  version: 0.12.4
+  resolution: "@plotly/d3-sankey@npm:0.12.4"
   dependencies:
     d3-array: "npm:1 - 2"
     d3-shape: "npm:^1.2.0"
-  checksum: 10c0/4f6ce9812476ef5e96cfe7742737ef7bb0d59fe114ec4341b7845c4af8ba969e2364b0c587d036ffa7af3d9a9b5af38e225552e86418e038523c21595b491158
+  checksum: 10c0/1ad44ab6142cd1d88cd7b24854a746360bbe8d2c0e8fec11671bab70ea7e648e4956ec2f9cac2fda20c6a7aa0aa14f0aad4be25f994bb44fd6bd1247851f3819
   languageName: node
   linkType: hard
 
@@ -972,14 +972,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rolldown/pluginutils@npm:^1.0.0, @rolldown/pluginutils@npm:^1.1.1":
+"@rolldown/pluginutils@npm:^1.0.0, @rolldown/pluginutils@npm:^1.1.2":
   version: 1.1.2
   resolution: "@rolldown/pluginutils@npm:1.1.2"
   checksum: 10c0/e8efec560238e1e2aa6ac784a81dd6c2c1aae195c9eac1f8f4c1df43a6426d10c4c8c537fed9c5d0a1867b57c3258b7e0bdaff3a426f7d9dc995310b6f22fffe
   languageName: node
   linkType: hard
 
-"@turf/area@npm:^7.4.0":
+"@turf/area@npm:^7.5.1":
   version: 7.5.1
   resolution: "@turf/area@npm:7.5.1"
   dependencies:
@@ -991,7 +991,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@turf/centroid@npm:^7.4.0":
+"@turf/centroid@npm:^7.5.1":
   version: 7.5.1
   resolution: "@turf/centroid@npm:7.5.1"
   dependencies:
@@ -1013,7 +1013,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@turf/meta@npm:7.5.1, @turf/meta@npm:^7.4.0":
+"@turf/meta@npm:7.5.1, @turf/meta@npm:^7.5.1":
   version: 7.5.1
   resolution: "@turf/meta@npm:7.5.1"
   dependencies:
@@ -1129,155 +1129,162 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@typescript/typescript-aix-ppc64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-aix-ppc64@npm:7.0.2"
+"@typescript/typescript-aix-ppc64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-aix-ppc64@npm:7.1.2"
   conditions: os=aix & cpu=ppc64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-darwin-arm64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-darwin-arm64@npm:7.0.2"
+"@typescript/typescript-android-arm64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-android-arm64@npm:7.1.2"
+  conditions: os=android & cpu=arm64
+  languageName: node
+  linkType: hard
+
+"@typescript/typescript-darwin-arm64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-darwin-arm64@npm:7.1.2"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-darwin-x64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-darwin-x64@npm:7.0.2"
+"@typescript/typescript-darwin-x64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-darwin-x64@npm:7.1.2"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-freebsd-arm64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-freebsd-arm64@npm:7.0.2"
+"@typescript/typescript-freebsd-arm64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-freebsd-arm64@npm:7.1.2"
   conditions: os=freebsd & cpu=arm64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-freebsd-x64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-freebsd-x64@npm:7.0.2"
+"@typescript/typescript-freebsd-x64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-freebsd-x64@npm:7.1.2"
   conditions: os=freebsd & cpu=x64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-linux-arm64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-linux-arm64@npm:7.0.2"
+"@typescript/typescript-linux-arm64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-linux-arm64@npm:7.1.2"
   conditions: os=linux & cpu=arm64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-linux-arm@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-linux-arm@npm:7.0.2"
+"@typescript/typescript-linux-arm@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-linux-arm@npm:7.1.2"
   conditions: os=linux & cpu=arm
   languageName: node
   linkType: hard
 
-"@typescript/typescript-linux-loong64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-linux-loong64@npm:7.0.2"
+"@typescript/typescript-linux-loong64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-linux-loong64@npm:7.1.2"
   conditions: os=linux & cpu=loong64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-linux-mips64el@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-linux-mips64el@npm:7.0.2"
+"@typescript/typescript-linux-mips64el@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-linux-mips64el@npm:7.1.2"
   conditions: os=linux & cpu=mips64el
   languageName: node
   linkType: hard
 
-"@typescript/typescript-linux-ppc64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-linux-ppc64@npm:7.0.2"
+"@typescript/typescript-linux-ppc64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-linux-ppc64@npm:7.1.2"
   conditions: os=linux & cpu=ppc64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-linux-riscv64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-linux-riscv64@npm:7.0.2"
+"@typescript/typescript-linux-riscv64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-linux-riscv64@npm:7.1.2"
   conditions: os=linux & cpu=riscv64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-linux-s390x@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-linux-s390x@npm:7.0.2"
+"@typescript/typescript-linux-s390x@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-linux-s390x@npm:7.1.2"
   conditions: os=linux & cpu=s390x
   languageName: node
   linkType: hard
 
-"@typescript/typescript-linux-x64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-linux-x64@npm:7.0.2"
+"@typescript/typescript-linux-x64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-linux-x64@npm:7.1.2"
   conditions: os=linux & cpu=x64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-netbsd-arm64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-netbsd-arm64@npm:7.0.2"
+"@typescript/typescript-netbsd-arm64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-netbsd-arm64@npm:7.1.2"
   conditions: os=netbsd & cpu=arm64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-netbsd-x64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-netbsd-x64@npm:7.0.2"
+"@typescript/typescript-netbsd-x64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-netbsd-x64@npm:7.1.2"
   conditions: os=netbsd & cpu=x64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-openbsd-arm64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-openbsd-arm64@npm:7.0.2"
+"@typescript/typescript-openbsd-arm64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-openbsd-arm64@npm:7.1.2"
   conditions: os=openbsd & cpu=arm64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-openbsd-x64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-openbsd-x64@npm:7.0.2"
+"@typescript/typescript-openbsd-x64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-openbsd-x64@npm:7.1.2"
   conditions: os=openbsd & cpu=x64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-sunos-x64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-sunos-x64@npm:7.0.2"
+"@typescript/typescript-sunos-x64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-sunos-x64@npm:7.1.2"
   conditions: os=sunos & cpu=x64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-win32-arm64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-win32-arm64@npm:7.0.2"
+"@typescript/typescript-win32-arm64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-win32-arm64@npm:7.1.2"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-win32-x64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-win32-x64@npm:7.0.2"
+"@typescript/typescript-win32-x64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-win32-x64@npm:7.1.2"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
 
-"@vitejs/plugin-react@npm:6.3.1":
-  version: 6.3.1
-  resolution: "@vitejs/plugin-react@npm:6.3.1"
+"@vitejs/plugin-react@npm:6.4.0":
+  version: 6.4.0
+  resolution: "@vitejs/plugin-react@npm:6.4.0"
   dependencies:
-    "@rolldown/pluginutils": "npm:^1.1.1"
+    "@rolldown/pluginutils": "npm:^1.1.2"
   peerDependencies:
     "@rolldown/plugin-babel": ^0.1.7 || ^0.2.0 || ^0.3.0
     babel-plugin-react-compiler: ^1.0.0
-    oxc-transform-react: ">=0.152.0 <0.157.0"
+    oxc-transform-react: ">=0.152.0 <0.165.0"
     vite: ^8.0.0
   peerDependenciesMeta:
     "@rolldown/plugin-babel":
@@ -1286,7 +1293,7 @@ __metadata:
       optional: true
     oxc-transform-react:
       optional: true
-  checksum: 10c0/1a73b6621e2d118bf374f1d55b29202dcaeadafb713646d67abf744d579cb47120f38a3134ddcc28be728be6be9edff0eee3f223d4bbe73bd24153c377cf6a66
+  checksum: 10c0/e43b8ca614f5819ba0c2835cf56264aea8944cead3e0c2bc4fbfca579d107751d0bea0afe02f8a6aea3a77cf154e43d2c1d24ab6178d1372828e910c8202e1ff
   languageName: node
   linkType: hard
 
@@ -1850,7 +1857,7 @@ __metadata:
     "@types/react": "npm:19.3.4"
     "@types/react-dom": "npm:19.3.0"
     "@types/react-plotly.js": "npm:2.6.4"
-    "@vitejs/plugin-react": "npm:6.3.1"
+    "@vitejs/plugin-react": "npm:6.4.0"
     "@vitest/browser": "npm:5.1.2"
     "@vitest/browser-playwright": "npm:5.1.2"
     "@vitest/coverage-v8": "npm:5.1.2"
@@ -1860,13 +1867,13 @@ __metadata:
     mathjs: "npm:15.3.0"
     nerdamer: "npm:2.1.0"
     playwright: "npm:1.66.1"
-    plotly.js: "npm:4.3.1"
+    plotly.js: "npm:4.4.0"
     prettier: "npm:3.10.3"
     react: "npm:19.3.1"
     react-dom: "npm:19.3.1"
     react-plotly.js: "npm:4.1.0"
-    typescript: "npm:7.0.2"
-    vite: "npm:8.4.4"
+    typescript: "npm:7.1.2"
+    vite: "npm:8.4.5"
     vite-tsconfig-paths: "npm:6.1.1"
     vitest: "npm:5.1.2"
     vitest-browser-react: "npm:2.3.0"
@@ -2129,10 +2136,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"earcut@npm:^3.2.4":
-  version: 3.2.5
-  resolution: "earcut@npm:3.2.5"
-  checksum: 10c0/4b05ca129533a2e2e197ac167b07c326f62b7df06d388112aca2c5d073811ef06b332284d0fb382394e5927db0059f2ad13504a84bfb4f021e94c80996aa9295
+"earcut@npm:^3.2.5":
+  version: 3.3.0
+  resolution: "earcut@npm:3.3.0"
+  checksum: 10c0/051e359d78c764881629fe147b06fc559e3f25c598c7b37f3271b243dcbbd8b6a306689e1da6085e3fc8e45f94e154f1a3e062b594f4f19678dc5c013815af52
   languageName: node
   linkType: hard
 
@@ -3305,30 +3312,29 @@ __metadata:
   languageName: node
   linkType: hard
 
-"maplibre-gl@npm:6.20.0":
-  version: 6.20.0
-  resolution: "maplibre-gl@npm:6.20.0"
+"maplibre-gl@npm:6.23.1":
+  version: 6.23.1
+  resolution: "maplibre-gl@npm:6.23.1"
   dependencies:
     "@mapbox/point-geometry": "npm:^1.1.0"
     "@mapbox/tiny-sdf": "npm:^2.3.0"
     "@mapbox/unitbezier": "npm:^1.0.0"
     "@mapbox/vector-tile": "npm:^3.0.0"
     "@maplibre/geojson-vt": "npm:^7.0.1"
-    "@maplibre/maplibre-gl-style-spec": "npm:^26.11.0"
-    "@maplibre/mlt": "npm:^1.3.0"
-    "@maplibre/vt-pbf": "npm:^4.3.3"
+    "@maplibre/maplibre-gl-style-spec": "npm:^27.6.0"
+    "@maplibre/mlt": "npm:^1.6.0"
+    "@maplibre/vt-pbf": "npm:^4.3.5"
     "@types/geojson": "npm:^7946.0.16"
     bidi-js: "npm:^1.1.0"
-    earcut: "npm:^3.2.4"
+    earcut: "npm:^3.2.5"
     gl-matrix: "npm:^3.4.4"
     kdbush: "npm:^4.1.0"
     murmurhash-js: "npm:^1.0.0"
-    pbf: "npm:^5.2.0"
+    pbf: "npm:^5.2.1"
     potpack: "npm:^2.1.0"
-    quickselect: "npm:^3.0.0"
     tinyqueue: "npm:^3.0.0"
     zustand: "npm:^5.1.0"
-  checksum: 10c0/db2b7fd603f39b38df7fbb55d5ce8953ba07589faeebd6ecfd581322457e0dd7081cdbf6d1cd9cb18aef47e4ddbda28a4a12fd35d087c656e55a81a995c203ba
+  checksum: 10c0/eb71bde31cfd2d6e463a6a13991eda1d23ea24866dae82f9eec93a75d380518e43092090bd45c6937e6d22abf7a92e7e313488c899e21c03d800847a98e579dc
   languageName: node
   linkType: hard
 
@@ -3654,7 +3660,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"pbf@npm:^5.0.0, pbf@npm:^5.2.0, pbf@npm:^5.2.1":
+"pbf@npm:^5.0.0, pbf@npm:^5.2.1":
   version: 5.2.1
   resolution: "pbf@npm:5.2.1"
   dependencies:
@@ -3729,18 +3735,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"plotly.js@npm:4.3.1":
-  version: 4.3.1
-  resolution: "plotly.js@npm:4.3.1"
+"plotly.js@npm:4.4.0":
+  version: 4.4.0
+  resolution: "plotly.js@npm:4.4.0"
   dependencies:
     "@plotly/d3": "npm:3.8.2"
-    "@plotly/d3-sankey": "npm:0.12.3"
+    "@plotly/d3-sankey": "npm:0.12.4"
     "@plotly/d3-sankey-circular": "npm:0.33.1"
     "@plotly/point-cluster": "npm:^3.1.9"
     "@plotly/regl": "npm:^2.1.2"
-    "@turf/area": "npm:^7.4.0"
-    "@turf/centroid": "npm:^7.4.0"
-    "@turf/meta": "npm:^7.4.0"
+    "@turf/area": "npm:^7.5.1"
+    "@turf/centroid": "npm:^7.5.1"
+    "@turf/meta": "npm:^7.5.1"
     "@types/d3": "npm:^3.5.53"
     base64-arraybuffer: "npm:^1.0.2"
     country-iso-search: "npm:^0.1.2"
@@ -3759,7 +3765,7 @@ __metadata:
     has-hover: "npm:^1.0.1"
     has-passive-events: "npm:^1.0.0"
     is-mobile: "npm:^5.0.0"
-    maplibre-gl: "npm:6.20.0"
+    maplibre-gl: "npm:6.23.1"
     mouse-event-offset: "npm:^3.0.2"
     native-promise-only: "npm:^0.8.1"
     parse-svg-path: "npm:^0.2.0"
@@ -3775,7 +3781,7 @@ __metadata:
     topojson-client: "npm:^3.1.0"
     webgl-context: "npm:^2.2.0"
     world-calendars: "npm:^1.0.4"
-  checksum: 10c0/772c4e4c8a62e9e5b6fc0cb4d66d6d74f694a42840f47554c3567f63a29b70c674876fc9572fd37417b63201f7f32e317ea2c79242f2b1a2b367c85d2e255106
+  checksum: 10c0/8c9701a6f60f6302fb6683261f0b05e9c238435a674c58e833720d4be00cee8dd250ed9ee724a81c15e53f48145bc46eef141040c1fdbb6f4e20ac5999836e67
   languageName: node
   linkType: hard
 
@@ -4114,7 +4120,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"rolldown@npm:~1.5.0":
+"rolldown@npm:~1.5.1":
   version: 1.5.1
   resolution: "rolldown@npm:1.5.1"
   dependencies:
@@ -4584,32 +4590,35 @@ __metadata:
   languageName: node
   linkType: hard
 
-"typescript@npm:7.0.2":
-  version: 7.0.2
-  resolution: "typescript@npm:7.0.2"
+"typescript@npm:7.1.2":
+  version: 7.1.2
+  resolution: "typescript@npm:7.1.2"
   dependencies:
-    "@typescript/typescript-aix-ppc64": "npm:7.0.2"
-    "@typescript/typescript-darwin-arm64": "npm:7.0.2"
-    "@typescript/typescript-darwin-x64": "npm:7.0.2"
-    "@typescript/typescript-freebsd-arm64": "npm:7.0.2"
-    "@typescript/typescript-freebsd-x64": "npm:7.0.2"
-    "@typescript/typescript-linux-arm": "npm:7.0.2"
-    "@typescript/typescript-linux-arm64": "npm:7.0.2"
-    "@typescript/typescript-linux-loong64": "npm:7.0.2"
-    "@typescript/typescript-linux-mips64el": "npm:7.0.2"
-    "@typescript/typescript-linux-ppc64": "npm:7.0.2"
-    "@typescript/typescript-linux-riscv64": "npm:7.0.2"
-    "@typescript/typescript-linux-s390x": "npm:7.0.2"
-    "@typescript/typescript-linux-x64": "npm:7.0.2"
-    "@typescript/typescript-netbsd-arm64": "npm:7.0.2"
-    "@typescript/typescript-netbsd-x64": "npm:7.0.2"
-    "@typescript/typescript-openbsd-arm64": "npm:7.0.2"
-    "@typescript/typescript-openbsd-x64": "npm:7.0.2"
-    "@typescript/typescript-sunos-x64": "npm:7.0.2"
-    "@typescript/typescript-win32-arm64": "npm:7.0.2"
-    "@typescript/typescript-win32-x64": "npm:7.0.2"
+    "@typescript/typescript-aix-ppc64": "npm:7.1.2"
+    "@typescript/typescript-android-arm64": "npm:7.1.2"
+    "@typescript/typescript-darwin-arm64": "npm:7.1.2"
+    "@typescript/typescript-darwin-x64": "npm:7.1.2"
+    "@typescript/typescript-freebsd-arm64": "npm:7.1.2"
+    "@typescript/typescript-freebsd-x64": "npm:7.1.2"
+    "@typescript/typescript-linux-arm": "npm:7.1.2"
+    "@typescript/typescript-linux-arm64": "npm:7.1.2"
+    "@typescript/typescript-linux-loong64": "npm:7.1.2"
+    "@typescript/typescript-linux-mips64el": "npm:7.1.2"
+    "@typescript/typescript-linux-ppc64": "npm:7.1.2"
+    "@typescript/typescript-linux-riscv64": "npm:7.1.2"
+    "@typescript/typescript-linux-s390x": "npm:7.1.2"
+    "@typescript/typescript-linux-x64": "npm:7.1.2"
+    "@typescript/typescript-netbsd-arm64": "npm:7.1.2"
+    "@typescript/typescript-netbsd-x64": "npm:7.1.2"
+    "@typescript/typescript-openbsd-arm64": "npm:7.1.2"
+    "@typescript/typescript-openbsd-x64": "npm:7.1.2"
+    "@typescript/typescript-sunos-x64": "npm:7.1.2"
+    "@typescript/typescript-win32-arm64": "npm:7.1.2"
+    "@typescript/typescript-win32-x64": "npm:7.1.2"
   dependenciesMeta:
     "@typescript/typescript-aix-ppc64":
+      optional: true
+    "@typescript/typescript-android-arm64":
       optional: true
     "@typescript/typescript-darwin-arm64":
       optional: true
@@ -4651,36 +4660,39 @@ __metadata:
       optional: true
   bin:
     tsc: bin/tsc
-  checksum: 10c0/3dcee51ec8c332492325bcdbf7df48b66668751f127e622ae7d41b6c716eb19184424a45e14f7750f50f340232388b69e6287859155f06a5ce2df76f12cb31cf
+  checksum: 10c0/88662f8805c9869218d3b006a4ff760383cb91ffc66f47acd36353582ccea1449b0ee43a814a3299f5af84e6ae3edb2bf09efb1553777780e739daa563e3f33e
   languageName: node
   linkType: hard
 
-"typescript@patch:typescript@npm%3A7.0.2#optional!builtin<compat/typescript>":
-  version: 7.0.2
-  resolution: "typescript@patch:typescript@npm%3A7.0.2#optional!builtin<compat/typescript>::version=7.0.2&hash=3bafbf"
+"typescript@patch:typescript@npm%3A7.1.2#optional!builtin<compat/typescript>":
+  version: 7.1.2
+  resolution: "typescript@patch:typescript@npm%3A7.1.2#optional!builtin<compat/typescript>::version=7.1.2&hash=3bafbf"
   dependencies:
-    "@typescript/typescript-aix-ppc64": "npm:7.0.2"
-    "@typescript/typescript-darwin-arm64": "npm:7.0.2"
-    "@typescript/typescript-darwin-x64": "npm:7.0.2"
-    "@typescript/typescript-freebsd-arm64": "npm:7.0.2"
-    "@typescript/typescript-freebsd-x64": "npm:7.0.2"
-    "@typescript/typescript-linux-arm": "npm:7.0.2"
-    "@typescript/typescript-linux-arm64": "npm:7.0.2"
-    "@typescript/typescript-linux-loong64": "npm:7.0.2"
-    "@typescript/typescript-linux-mips64el": "npm:7.0.2"
-    "@typescript/typescript-linux-ppc64": "npm:7.0.2"
-    "@typescript/typescript-linux-riscv64": "npm:7.0.2"
-    "@typescript/typescript-linux-s390x": "npm:7.0.2"
-    "@typescript/typescript-linux-x64": "npm:7.0.2"
-    "@typescript/typescript-netbsd-arm64": "npm:7.0.2"
-    "@typescript/typescript-netbsd-x64": "npm:7.0.2"
-    "@typescript/typescript-openbsd-arm64": "npm:7.0.2"
-    "@typescript/typescript-openbsd-x64": "npm:7.0.2"
-    "@typescript/typescript-sunos-x64": "npm:7.0.2"
-    "@typescript/typescript-win32-arm64": "npm:7.0.2"
-    "@typescript/typescript-win32-x64": "npm:7.0.2"
+    "@typescript/typescript-aix-ppc64": "npm:7.1.2"
+    "@typescript/typescript-android-arm64": "npm:7.1.2"
+    "@typescript/typescript-darwin-arm64": "npm:7.1.2"
+    "@typescript/typescript-darwin-x64": "npm:7.1.2"
+    "@typescript/typescript-freebsd-arm64": "npm:7.1.2"
+    "@typescript/typescript-freebsd-x64": "npm:7.1.2"
+    "@typescript/typescript-linux-arm": "npm:7.1.2"
+    "@typescript/typescript-linux-arm64": "npm:7.1.2"
+    "@typescript/typescript-linux-loong64": "npm:7.1.2"
+    "@typescript/typescript-linux-mips64el": "npm:7.1.2"
+    "@typescript/typescript-linux-ppc64": "npm:7.1.2"
+    "@typescript/typescript-linux-riscv64": "npm:7.1.2"
+    "@typescript/typescript-linux-s390x": "npm:7.1.2"
+    "@typescript/typescript-linux-x64": "npm:7.1.2"
+    "@typescript/typescript-netbsd-arm64": "npm:7.1.2"
+    "@typescript/typescript-netbsd-x64": "npm:7.1.2"
+    "@typescript/typescript-openbsd-arm64": "npm:7.1.2"
+    "@typescript/typescript-openbsd-x64": "npm:7.1.2"
+    "@typescript/typescript-sunos-x64": "npm:7.1.2"
+    "@typescript/typescript-win32-arm64": "npm:7.1.2"
+    "@typescript/typescript-win32-x64": "npm:7.1.2"
   dependenciesMeta:
     "@typescript/typescript-aix-ppc64":
+      optional: true
+    "@typescript/typescript-android-arm64":
       optional: true
     "@typescript/typescript-darwin-arm64":
       optional: true
@@ -4722,7 +4734,7 @@ __metadata:
       optional: true
   bin:
     tsc: bin/tsc
-  checksum: 10c0/6b3cdc369cd829d46e00734ea64233ee84419c2825ad8fe408915adde77abced4b7a2401f7eed517d54a7a4f5d1c1869753cb99018df1c2159c761d9f33483a6
+  checksum: 10c0/d76d6b12e9bedfcf47cd52c54362ecb3d11974aeca65cc03b7b58326df3b909990585a9d39625b840b550d21af0811f84ab0ed70e800682c8dd0a93b7affa664
   languageName: node
   linkType: hard
 
@@ -4781,16 +4793,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vite@npm:8.4.4":
-  version: 8.4.4
-  resolution: "vite@npm:8.4.4"
+"vite@npm:8.4.5":
+  version: 8.4.5
+  resolution: "vite@npm:8.4.5"
   dependencies:
     fsevents: "npm:~2.3.3"
     lightningcss: "npm:^1.33.0"
     napi-windows-process-start-time: "npm:^0.1.0"
     picomatch: "npm:^4.0.7"
     postcss: "npm:^8.5.35"
-    rolldown: "npm:~1.5.0"
+    rolldown: "npm:~1.5.1"
     tinyglobby: "npm:^0.2.17"
   peerDependencies:
     "@types/node": ^20.19.0 || >=22.12.0
@@ -4837,7 +4849,7 @@ __metadata:
       optional: true
   bin:
     vite: bin/vite.js
-  checksum: 10c0/530e87079b868977a06654ce9905797fff8860e0e76dc5344ae4ad8388eb3d77683df3e704d03b5861d9a3bac76220f77ddd7ceea633b6544c1036e51708d80c
+  checksum: 10c0/b6fb5992dc32e1f11d71be35e02094b2bdf539633b5d93a744714b16af6792e2e4eca4fa854ae98962d59a508d5f05d402351f35e7e1b884c50970e17e00ad1a
   languageName: node
   linkType: hard
 
