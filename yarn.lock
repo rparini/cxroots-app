@@ -1863,7 +1863,7 @@ __metadata:
     "@vitest/coverage-v8": "npm:5.1.2"
     "@vitest/ui": "npm:5.1.2"
     gh-pages: "npm:6.3.0"
-    katex: "npm:0.19.1"
+    katex: "npm:0.19.5"
     mathjs: "npm:15.3.0"
     nerdamer: "npm:2.1.0"
     playwright: "npm:1.66.1"
@@ -3102,14 +3102,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"katex@npm:0.19.1":
-  version: 0.19.1
-  resolution: "katex@npm:0.19.1"
+"katex@npm:0.19.5":
+  version: 0.19.5
+  resolution: "katex@npm:0.19.5"
   dependencies:
     commander: "npm:^15.0.0"
   bin:
     katex: cli.js
-  checksum: 10c0/20ceeefe75b852acfb1739aa1fe64322acee332cdd7ccefb6e952285c27201ccfb92c65afb38d555d53a41756fba77b7cd60462f8cfce7323a3902ef2e57ad91
+  checksum: 10c0/9986b50a04b8385348c13a4f8730b114cd23c3e4c2e9e3acad92f30925b1d7ec8336ee8f0965552e5198af230ce1947da8d84440cd3652b222d584f8fe24d79b
   languageName: node
   linkType: hard
 
